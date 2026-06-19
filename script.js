@@ -70,6 +70,8 @@ cityInput.addEventListener('keydown', (event) => {
   if (event.key === 'Enter') {
     event.preventDefault();
     searchCity();
+    
+    document.querySelector('.weather').style.display = 'block';
   }
 });
 
